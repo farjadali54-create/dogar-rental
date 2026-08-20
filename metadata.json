@@ -1,0 +1,6 @@
+{
+  "name": "DOGAR RENT A CAR",
+  "description": "Premium luxury car rental service in Lahore, Pakistan with interactive 3D fleet showcase, instant WhatsApp booking, and VIP chauffeur & self-drive options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
